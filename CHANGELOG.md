@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.2 (2026-12-02)
+
+- `flutter-ci-debugging` now also covers pipelines that are too slow, not only failing: a new `references/ci-speed.md` to measure each step with `gh`, rank test files, fix slow test patterns, cut setup cost, test only affected packages and bundle test files with care. The order of payoff follows the benchmarks in [Rahiche/flutter_ci_talk](https://github.com/Rahiche/flutter_ci_talk), summarised and linked, not copied.
+
 ## 0.6.1 (2026-11-22)
 
 - `devops`: added `flutter-ci-debugging`, an original skill for Flutter builds that fail, stall or are killed on GitHub-hosted runners: evidence with `gh`, failure signatures, Gradle sizing for the runner, Jetifier, per-app caches and local measurement.
