@@ -107,7 +107,7 @@ All four come from [agent-skills-standard](https://github.com/hoangnguyen0403/ag
 
 | Skill | Use it when |
 |---|---|
-| [`flutter-ci-debugging`](skills/devops/flutter-ci-debugging/SKILL.md) | A Flutter build fails, stalls or is killed on GitHub Actions (exit 143, `Java heap space`, `JetifyTransform`, no space left). Reads the evidence with `gh`, classifies the failure, sizes Gradle for the runner, checks whether Jetifier can go, and measures before pushing. |
+| [`flutter-ci-debugging`](skills/devops/flutter-ci-debugging/SKILL.md) | A Flutter build fails, stalls or is killed on GitHub Actions (exit 143, `Java heap space`, `JetifyTransform`, no space left), or CI is too slow. Reads the evidence with `gh`, classifies the failure, sizes Gradle for the runner, checks whether Jetifier can go, measures each step before speeding anything up, and measures before pushing. |
 | [`gcp-cloud-run-ops`](skills/devops/gcp-cloud-run-ops/SKILL.md) | You deploy, verify, roll back or diagnose Cloud Run services. Images by digest, revisions created without traffic, traffic shifted only after they start, tags cleared so 0% revisions stop billing warm instances, and a production yes before any change. Ships two read-only scripts: a post-deploy check and a cost and traffic snapshot. |
 
 ## Good skills we link to instead of copying
