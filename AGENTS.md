@@ -30,3 +30,7 @@ uv run --with pyyaml python scripts/validate-skills.py
 ```
 
 Docs-only changes need no other checks. Run `python3 -I skills/meta/skill-audit/scripts/audit.py` after changing the audit script and read the output.
+
+## Complete a release
+
+When an approved change bumps pack versions, carry it through merge, tag and a published GitHub release after checks pass, unless the user explicitly asks to stop earlier. Follow the release procedure in `CONTRIBUTING.md`. A merged PR or version bump alone is incomplete. Verify the published release and tag, then include the release URL in the final response. If publication is blocked, report the blocker and the unpublished version.

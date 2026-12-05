@@ -53,4 +53,10 @@ CI is kept small. `validate` (about 30 seconds) runs only when skills, scripts, 
 
 ## Releases
 
-Bump the version in every pack's `plugin.json` and in `marketplace.json` together (the validator checks they match), add a `CHANGELOG.md` entry, tag `vX.Y.Z`, and publish a GitHub release. Plugin installs update only when the version changes.
+A versioned change is complete when its merged commit has both a tag and a published GitHub release. Everyone shipping a version bump should finish this procedure unless the user explicitly requests an earlier stopping point. Plugin installs update only when the version changes.
+
+1. Bump every pack's `plugin.json` and `marketplace.json` together, and add the matching `CHANGELOG.md` entry.
+2. Run the full verifier before the PR. Merge only after all PR checks pass, then confirm validation on the merged commit. Review any report-only security findings separately; a successful scan job alone does not mean there are no findings.
+3. Publish `vX.Y.Z` against the exact verified merge commit with release notes covering changes since the last published release. Use `gh release create vX.Y.Z --target <merge-sha> --title "vX.Y.Z" --notes-file <notes-file> --latest` for a stable release. This creates the tag and release together. Inspect any existing tag or release first; never move a published tag to make a retry work.
+4. Verify `gh release view vX.Y.Z --json url,tagName,isDraft,isPrerelease,targetCommitish` shows the expected published release, and resolve the remote tag to confirm it points to the intended commit.
+5. Include the release URL in the completion report. If publishing is blocked, state the blocker and that the version remains unpublished.
