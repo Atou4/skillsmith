@@ -17,6 +17,7 @@ A user runs the `skills` CLI against the repo and is offered exactly the skills 
 
 Preconditions:
 
+- Node 22.20+ for the current `skills` CLI; CI uses Node 24.
 - Network access for `npx` to fetch the CLI.
 - `verify.sh doctor` passes.
 

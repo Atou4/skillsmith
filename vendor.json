@@ -80,6 +80,26 @@
       "commit": "6ec2bb58334ca3014573c4cbd4834ee3a40afd9d",
       "license": "MIT",
       "copied": "2026-11-22"
+    },
+    {
+      "skill": "impeccable",
+      "bucket": "ui-ux",
+      "author": "Paul Bakaus",
+      "repo": "pbakaus/impeccable",
+      "path": ".agents/skills/impeccable",
+      "commit": "63469aab280ac4e0829ef97f85f7a224c85569ca",
+      "license": "Apache-2.0",
+      "copied": "2026-12-04"
+    },
+    {
+      "skill": "hallmark",
+      "bucket": "frontend",
+      "author": "Together AI",
+      "repo": "Nutlope/hallmark",
+      "path": "skills/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "license": "MIT",
+      "copied": "2026-12-04"
     }
   ]
 }
