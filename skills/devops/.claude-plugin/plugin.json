@@ -1,6 +1,6 @@
 {
   "name": "devops",
-  "version": "0.6.2",
+  "version": "0.7.0",
   "description": "Build, ship and run: deploy, verify, roll back and diagnose Google Cloud Run services, and debug failing or slow Flutter CI builds.",
   "author": {
     "name": "Atou4",

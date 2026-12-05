@@ -1,0 +1,18 @@
+{
+  "name": "frontend",
+  "version": "0.7.0",
+  "description": "Build websites with an explicit visual direction and browser verification",
+  "author": {
+    "name": "Atou4",
+    "url": "https://github.com/Atou4"
+  },
+  "homepage": "https://github.com/Atou4/skillsmith",
+  "repository": "https://github.com/Atou4/skillsmith",
+  "license": "MIT",
+  "keywords": [
+    "frontend"
+  ],
+  "skills": [
+    "./hallmark"
+  ]
+}

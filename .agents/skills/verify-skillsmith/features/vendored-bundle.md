@@ -1,6 +1,6 @@
-# Vendored UI/UX bundle
+# Vendored skill bundles
 
-The three third-party UI/UX skills ship unmodified with their upstream licenses, credited in the notices file, so redistribution stays compliant.
+Third-party UI/UX, frontend and mobile skills ship unmodified with their upstream licenses and credits in the notices file.
 
 ## Sub-features
 
@@ -10,7 +10,7 @@ The three third-party UI/UX skills ship unmodified with their upstream licenses,
 
 ## How to get to it (user POV)
 
-- Open `skills/ui-ux/<skill>/` and `THIRD_PARTY_NOTICES.md`.
+- Open `skills/<pack>/<skill>/` and `THIRD_PARTY_NOTICES.md`.
 - Install the bundle with the rest of the plugin; the skills appear alongside the meta skills.
 
 ## Driving it with verify.sh
@@ -20,9 +20,9 @@ Preconditions:
 - `verify.sh doctor` passes.
 - Network access and `gh` for the unmodified check.
 
-- **License and notices (offline).** `scripts/validate-skills.py` fails if any `vendor.json` entry lacks a `LICENSE` file or a `THIRD_PARTY_NOTICES.md` row naming the skill and its pinned commit.
+- **License and notices (offline).** Preserve any required upstream NOTICE as well as LICENSE. Impeccable's notice is in `docs/third-party/impeccable-NOTICE.md`. `scripts/validate-skills.py` fails if any `vendor.json` entry lacks a `LICENSE` file or a `THIRD_PARTY_NOTICES.md` row naming the skill and its pinned commit.
 - **Unmodified (network).** Run `verify.sh vendor`. It hashes every local file as a git blob and compares with upstream's tree at the pinned commit. End state: `PASS: vendor: <n> vendored skills byte-identical to their pinned upstream`. A modified, missing or extra file (other than `LICENSE`) fails with the file names in `artifacts/<RUN_ID>/vendor.txt`.
-- **Install.** `verify.sh install` and `verify.sh discover` both list `better-motion`, `better-ui`, `emil-design-eng` and `ui-ux-pro-max`; the `ui-ux` plugin registers exactly those four.
+- **Install.** `verify.sh install` and `verify.sh discover` list every vendored skill. The `ui-ux` plugin registers `better-motion`, `better-ui`, `emil-design-eng`, `impeccable` and `ui-ux-pro-max`; the `frontend` plugin registers `hallmark`.
 
 ## Gotchas
 

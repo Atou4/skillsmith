@@ -16,7 +16,8 @@ Agent skills for Claude Code and Codex, organized as packs you install separatel
 | Pack (plugin) | Skills | For |
 |---|---|---|
 | [`skillsmith`](skills/meta/) | 6 | Managing agent skills, and routing project work to the right skill |
-| [`ui-ux`](skills/ui-ux/) | 4 | Design direction, polish, motion, interaction feel (third-party, unmodified) |
+| [`ui-ux`](skills/ui-ux/) | 5 | Design direction, critique, polish, motion and interaction feel (third-party, unmodified) |
+| [`frontend`](skills/frontend/) | 1 | New websites with a chosen visual direction and browser checks (third-party, unmodified) |
 | [`workflows`](skills/workflows/) | 2 | Multi-step engineering workflows |
 | [`mobile`](skills/mobile/) | 4 | Phone and tablet apps: Flutter performance, security, testing and error handling (third-party, unmodified) |
 | [`devops`](skills/devops/) | 2 | Build, ship and run: Google Cloud Run operations and Flutter CI debugging |
@@ -31,6 +32,7 @@ Each pack adds only its own skill descriptions to your sessions, so install the 
 claude plugin marketplace add Atou4/skillsmith
 claude plugin install skillsmith@skillsmith      # meta pack
 claude plugin install ui-ux@skillsmith           # optional
+claude plugin install frontend@skillsmith        # optional
 claude plugin install workflows@skillsmith       # optional
 claude plugin install mobile@skillsmith          # optional
 claude plugin install devops@skillsmith          # optional
@@ -42,6 +44,7 @@ claude plugin install devops@skillsmith          # optional
 codex plugin marketplace add Atou4/skillsmith
 codex plugin add skillsmith@skillsmith
 codex plugin add ui-ux@skillsmith
+codex plugin add frontend@skillsmith
 codex plugin add workflows@skillsmith
 codex plugin add mobile@skillsmith
 codex plugin add devops@skillsmith
@@ -82,8 +85,19 @@ find a skill -> skill-vetter -> skill-pack-installer -> skill-audit -> skill-syn
 | [`better-ui`](skills/ui-ux/better-ui/SKILL.md) | Jakub Krehel | You want a detail pass: radius, optical alignment, surface depth, icons, hit areas. |
 | [`better-motion`](skills/ui-ux/better-motion/SKILL.md) | Jakub Krehel | You are deciding what should animate, and need exact durations, easing and recipes. |
 | [`emil-design-eng`](skills/ui-ux/emil-design-eng/SKILL.md) | Emil Kowalski | You are polishing a component's interactions and feel. |
+| [`impeccable`](skills/ui-ux/impeccable/SKILL.md) | Paul Bakaus | You want a design critique, accessibility audit or a targeted pass on hierarchy, typography, layout and polish. |
 
 Licenses, sources and pinned commits are in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). CI proves each copy is byte-identical to its pinned upstream commit, and a weekly job opens an issue when upstream moves.
+
+### `frontend`: website creation
+
+| Skill | By | Use it when |
+|---|---|---|
+| [`hallmark`](skills/frontend/hallmark/SKILL.md) | Together AI | You are building a new website and want to choose from 50 visual themes or request a custom direction, then check the rendered result. |
+
+Hallmark is MIT licensed and vendored unmodified. Its static helpers need Node 18+; browser checks also need Chrome or Chromium and `puppeteer-core`. No API key is required. An available `TOGETHER_API_KEY` activates its optional comp workflow, which sends image prompts to Together AI and may incur charges. Installing the pack does not install browser dependencies or hooks.
+
+Choose one lead design workflow per task. Use Hallmark for a new themed site, Impeccable for critique and refinement, `better-ui` for component details, and `better-motion` for motion decisions. See the [design and motion guide](docs/design-and-motion.md) for examples, runtime requirements and limitations.
 
 ### `workflows`
 
@@ -101,7 +115,7 @@ Licenses, sources and pinned commits are in [`THIRD_PARTY_NOTICES.md`](THIRD_PAR
 | [`flutter-testing`](skills/mobile/flutter-testing/SKILL.md) | Hoang Nguyen | You are writing unit, widget and Patrol integration tests, with the robot pattern and widget keys. |
 | [`flutter-error-handling`](skills/mobile/flutter-error-handling/SKILL.md) | Hoang Nguyen | You are turning exceptions into typed failures with `Either` in repositories and folding them in BLoCs. |
 
-All four come from [agent-skills-standard](https://github.com/hoangnguyen0403/agent-skills-standard) (MIT). They assume a BLoC-style architecture and, in `flutter-testing` and `flutter-error-handling`, project helpers (`TestWrapper`, `AppLogger` and similar) that you supply or replace. More groups (`frontend`, `backend`, `infra`) are added when their first skill is ready; see [`SCOPE.md`](SCOPE.md).
+All four come from [agent-skills-standard](https://github.com/hoangnguyen0403/agent-skills-standard) (MIT). They assume a BLoC-style architecture and, in `flutter-testing` and `flutter-error-handling`, project helpers (`TestWrapper`, `AppLogger` and similar) that you supply or replace. More groups (`backend`, `infra`) are added when their first skill is ready; see [`SCOPE.md`](SCOPE.md).
 
 ### `devops`
 
@@ -121,7 +135,7 @@ Some excellent skills have no redistributable license file, so they are not copi
 | Backend (Postgres, auth) | `supabase`, `supabase-postgres-best-practices` from [supabase/agent-skills](https://github.com/supabase/agent-skills) | `npx skills add supabase/agent-skills --list` |
 | Infra (Firebase) | `firebase-*` skills from [firebase/agent-skills](https://github.com/firebase/agent-skills) | `npx skills add firebase/agent-skills --list` |
 
-The `frontend`, `backend` and `infra` packs here will hold original or cleanly licensed skills when they exist; see [`SCOPE.md`](SCOPE.md).
+The `backend` and `infra` packs here will hold original or cleanly licensed skills when they exist; see [`SCOPE.md`](SCOPE.md).
 
 ## Example: `skill-update-check`
 

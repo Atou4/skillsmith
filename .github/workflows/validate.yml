@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       - name: skills CLI discovers exactly the repo's skills
         run: RUN_ID=ci .agents/skills/verify-skillsmith/scripts/verify.sh discover
       - name: skill-audit finds every problem in a known-bad fixture

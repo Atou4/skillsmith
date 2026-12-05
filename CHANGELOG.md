@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 (2026-12-05)
+
+- `ui-ux`: added Impeccable, pinned at `63469aa`, for critique, audits and targeted design refinement. Preserved its Apache-2.0 license and upstream notice. Its launcher downloads a checksum-verified engine when needed; the binary is not bundled here.
+- New optional `frontend` pack with Hallmark, pinned at `04977e1`, for themed or custom website creation and browser checks. Browser dependencies, optional Together AI image generation and hook installation are documented separately.
+- Added a design and motion guide to route tasks between these workflows and the existing component and motion skills. Taste and Awwwards remain optional upstream alternatives.
+
 ## 0.6.2 (2026-12-02)
 
 - `flutter-ci-debugging` now also covers pipelines that are too slow, not only failing: a new `references/ci-speed.md` to measure each step with `gh`, rank test files, fix slow test patterns, cut setup cost, test only affected packages and bundle test files with care. The order of payoff follows the benchmarks in [Rahiche/flutter_ci_talk](https://github.com/Rahiche/flutter_ci_talk), summarised and linked, not copied.
