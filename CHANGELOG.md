@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.1 (2026-12-30)
+
+- `project-factory` now hands software builds to the workflow skills: new products and next features to `platform-pipeline`, external services across repos to `feature-forge`. Their approval gates apply; decks, documents, research and branding stay in the factory.
+- Widened the `project-factory` description so requests for decks, project documents and "which skill" questions load it.
+- Added the missing `frontend`, `ui-ux`, `mobile` and `devops` rows to `ROUTING.template.md`. An existing `~/.project-factory/ROUTING.md` is not updated.
+- `platform-pipeline` now sends non-software work to `project-factory`.
+- Documented that a version bump is complete only once it is tagged and published.
+
 ## 0.7.0 (2026-12-05)
 
 - `ui-ux`: added Impeccable, pinned at `63469aa`, for critique, audits and targeted design refinement. Preserved its Apache-2.0 license and upstream notice. Its launcher downloads a checksum-verified engine when needed; the binary is not bundled here.
