@@ -34,6 +34,8 @@ Before routing to a skill, confirm it is available in the current agent. If it i
 | Need | Skill | Source | Ships with skillsmith | Notes / fallback |
 |---|---|---|---|---|
 | Design direction, styles, palettes, type pairings | `ui-ux-pro-max` | nextlevelbuilder/ui-ux-pro-max-skill | yes (`ui-ux`) | Covers web and mobile stacks |
+| New website or page that should not look generated | `hallmark` | Nutlope/hallmark | yes (`frontend`) | New work only; on an existing design only if the user names it |
+| Design, critique, audit or harden an existing interface | `impeccable` | pbakaus/impeccable | yes (`ui-ux`) | Web and native mobile screens |
 | Polish: radius, alignment, depth, icons, hit areas | `better-ui` | jakubkrehel/skills | yes (`ui-ux`) | |
 | Motion: what to animate, durations, easing | `better-motion` | jakubkrehel/skills | yes (`ui-ux`) | |
 | Interaction feel and component polish | `emil-design-eng` | emilkowalski/skills | yes (`ui-ux`) | |
@@ -55,8 +57,14 @@ Before routing to a skill, confirm it is available in the current agent. If it i
 
 | Need | Skill | Source | Ships with skillsmith | Notes / fallback |
 |---|---|---|---|---|
-| Integrate an external service across several repos | `feature-forge` | Atou4/skillsmith | yes (`workflows`) | Contract first, harness before build |
-| Flutter implementation rules | `flutter-performance` | hoangnguyen0403/agent-skills-standard | no | Only when touching Flutter code |
+| Build a new product, or its next feature | `platform-pipeline` | Atou4/skillsmith | yes (`workflows`) | Hand off; its gates apply. Fallback: the factory's own phases |
+| Integrate an external service across several repos | `feature-forge` | Atou4/skillsmith | yes (`workflows`) | Hand off; its gates apply. Contract first, harness before build |
+| Flutter rebuilds, memory, rendering | `flutter-performance` | hoangnguyen0403/agent-skills-standard | yes (`mobile`) | Only when touching Flutter code |
+| Flutter error handling and recovery | `flutter-error-handling` | hoangnguyen0403/agent-skills-standard | yes (`mobile`) | Only when touching Flutter code |
+| Flutter secure storage, secrets, release hardening | `flutter-security` | hoangnguyen0403/agent-skills-standard | yes (`mobile`) | Only when touching Flutter code |
+| Flutter unit, widget and integration tests | `flutter-testing` | hoangnguyen0403/agent-skills-standard | yes (`mobile`) | Only when touching Flutter code |
+| Flutter CI that fails, stalls or is slow | `flutter-ci-debugging` | Atou4/skillsmith | yes (`devops`) | GitHub Actions |
+| Deploy, roll back or diagnose Google Cloud Run | `gcp-cloud-run-ops` | Atou4/skillsmith | yes (`devops`) | Changes live services; follow its checks |
 
 ## Narrative and deliverable
 

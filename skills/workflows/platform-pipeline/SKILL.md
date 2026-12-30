@@ -8,7 +8,9 @@ description: >
   feature (Feature cycle). Use for "start a PRD for X", "kick off
   building X from scratch", "new platform", "next feature for this
   platform", or /platform-pipeline. For integrating an external service
-  across repos that already exist, use feature-forge instead.
+  across repos that already exist, use feature-forge instead. For decks,
+  documents, research or branding, use project-factory, which hands
+  software builds to this workflow.
 ---
 
 # Platform pipeline
