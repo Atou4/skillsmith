@@ -1,6 +1,6 @@
 ---
 name: project-factory
-description: Global meta skill that runs any project from idea to deliverable by routing each phase - market research, brand identity, UI/UX design, metrics, narrative, build, QA - to the best installed skill, and keeping a living STATE.md per project plus a shared TOOLKIT.md of skills and lessons. Use when the user starts or continues a project ("new project", "continue project X", "what's next"), asks which skill to use for research, branding, UX/UI, metrics or a presentation, or says "update the factory" or "project factory".
+description: Global meta skill that runs any project from idea to deliverable by routing each phase - market research, brand identity, UI/UX design, metrics, narrative, build, QA - to the best installed skill, and keeping a living STATE.md per project plus a shared TOOLKIT.md of skills and lessons. Use when the user starts or continues a project ("new project", "continue project X", "what's next"); asks for a project deliverable such as a pitch deck, investor slides, a business plan, a go-to-market plan or another project document, even as a one-off; asks which skill to use for research, branding, UX/UI, metrics or a presentation (load this skill to answer, not memory); or says "update the factory" or "project factory". Not for code fixes or routine repo docs.
 ---
 
 # Project Factory
