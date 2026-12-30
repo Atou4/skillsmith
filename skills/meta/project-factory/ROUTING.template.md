@@ -55,7 +55,8 @@ Before routing to a skill, confirm it is available in the current agent. If it i
 
 | Need | Skill | Source | Ships with skillsmith | Notes / fallback |
 |---|---|---|---|---|
-| Integrate an external service across several repos | `feature-forge` | Atou4/skillsmith | yes (`workflows`) | Contract first, harness before build |
+| Build a new product, or its next feature | `platform-pipeline` | Atou4/skillsmith | yes (`workflows`) | Hand off; its gates apply. Fallback: the factory's own phases |
+| Integrate an external service across several repos | `feature-forge` | Atou4/skillsmith | yes (`workflows`) | Hand off; its gates apply. Contract first, harness before build |
 | Flutter implementation rules | `flutter-performance` | hoangnguyen0403/agent-skills-standard | no | Only when touching Flutter code |
 
 ## Narrative and deliverable

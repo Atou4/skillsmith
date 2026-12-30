@@ -62,9 +62,25 @@ Mark a task `doing` before a long job and `done` with its output after. When a s
 
 Sync outputs: a project may list `Sync outputs` (for example a deck and a glossary). After every progress update, refresh each one in the same turn and record the new version. If a project's outputs include a git repo, push to it after each update only when the user has approved automatic pushes for that repo, and record that approval in the project's `Decisions`.
 
+## Handoff to workflows
+
+The factory chooses; the workflows execute. When a software build matches one of these, hand it off instead of running its design, spec, build and QA here:
+
+| The work | Hand to |
+|---|---|
+| A new product, or the next feature of one | `platform-pipeline` |
+| An external service integrated across several existing repos | `feature-forge` |
+
+1. Confirm the workflow is installed. If it is not, say so and continue with the phases below.
+2. Record the handoff on the `Task board`: the workflow, the repo and where its state lives. Pass it the `Brief`, `Research` and `Metrics` it needs.
+3. While it runs, its approval gates and stop rules apply; do not add the factory's per-phase gate on top. The factory's `Rules` below still apply.
+4. When it finishes, record its output and verification evidence in `STATE.md`, and check the result against `Research` and `Metrics`. Do not redo its work.
+
+Decks, documents, research, branding and other non-software deliverables stay in the factory.
+
 ## Phases
 
-Each phase ends with a gate: summarize the output, save it to `STATE.md`, get approval before the next phase. A project may skip phases that its `Tracks` omit.
+Each phase ends with a gate: summarize the output, save it to `STATE.md`, get approval before the next phase. A project may skip phases that its `Tracks` omit. Work handed to a workflow follows `Handoff to workflows` instead.
 
 | # | Phase | Track | Saved under |
 |---|---|---|---|
